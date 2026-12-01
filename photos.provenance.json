@@ -1,0 +1,472 @@
+{
+  "about": "Provenance of every bundled photograph of hvac-company-louvre: real stock photographs from Pexels, each checked on its page (photographer, licence) and in the frame used (no recognisable people, brands, signage or house numbers). Originals are kept unchanged in the collection's git-ignored masters/hvac-company-louvre/ folder; sha256 identifies each. Retouching is non-generative only. No photograph here is AI-generated.",
+  "recordedAt": "2026-11-27",
+  "originals": [
+    {
+      "master": "pexels-20046694.jpg",
+      "source": "pexels",
+      "pexelsId": 20046694,
+      "page": "https://www.pexels.com/photo/trees-and-air-conditioner-by-building-wall-20046694/",
+      "photographer": "alpha innotec",
+      "photographerProfile": "https://www.pexels.com/@alpha-innotec-936418931/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/20046694/pexels-photo-20046694.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 4000,
+      "height": 2667,
+      "sha256": "6eac5255dbe5c06d842fa423de3fa84d6ba25a6f502ec29ada6250486759bb12",
+      "generated": false,
+      "uses": [
+        {
+          "id": "hero-heat-pump",
+          "crop": {
+            "left": 1000,
+            "top": 0,
+            "width": 2134,
+            "height": 2667
+          },
+          "retouch": [
+            {
+              "left": 1360,
+              "top": 1570,
+              "width": 320,
+              "height": 210,
+              "blur": 12,
+              "why": "the manufacturer's name on the unit's side panel"
+            }
+          ],
+          "alt": "An outdoor heat pump unit with a dark slatted grille stands on white gravel against a white rendered wall, between two clipped topiary trees in planters."
+        }
+      ]
+    },
+    {
+      "master": "pexels-38067300.jpg",
+      "source": "pexels",
+      "pexelsId": 38067300,
+      "page": "https://www.pexels.com/photo/modern-heat-pump-in-residential-setting-38067300/",
+      "photographer": "alpha innotec",
+      "photographerProfile": "https://www.pexels.com/@alpha-innotec-936418931/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/38067300/pexels-photo-38067300.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 6240,
+      "height": 4160,
+      "sha256": "b86714b53f0c1fb1de42da6cc751f2d6766eabb0b73878f5ba5ba3dcf25ac9fe",
+      "generated": false,
+      "uses": [
+        {
+          "id": "heat-pump-garden",
+          "crop": {
+            "left": 600,
+            "top": 0,
+            "width": 5640,
+            "height": 3760
+          },
+          "retouch": [
+            {
+              "left": 2200,
+              "top": 1090,
+              "width": 400,
+              "height": 220,
+              "blur": 14,
+              "why": "the manufacturer's name on the unit"
+            },
+            {
+              "left": 3980,
+              "top": 1010,
+              "width": 130,
+              "height": 130,
+              "blur": 10,
+              "why": "a small round maker’s badge"
+            }
+          ],
+          "alt": "A black and grey heat pump unit on a plinth in a garden, beside a red-brick wall, between a clipped hedge and a flowering shrub."
+        }
+      ]
+    },
+    {
+      "master": "pexels-20046693.jpg",
+      "source": "pexels",
+      "pexelsId": 20046693,
+      "page": "https://www.pexels.com/photo/plants-near-air-conditioner-and-building-wall-20046693/",
+      "photographer": "alpha innotec",
+      "photographerProfile": "https://www.pexels.com/@alpha-innotec-936418931/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/20046693/pexels-photo-20046693.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 4000,
+      "height": 2667,
+      "sha256": "16878e3d515b4623ef6cfacd67b5ef68376753872a1c05ee410dd9d47aa1781a",
+      "generated": false,
+      "uses": [
+        {
+          "id": "heat-pump-white-wall",
+          "crop": null,
+          "retouch": [
+            {
+              "left": 1670,
+              "top": 1570,
+              "width": 340,
+              "height": 160,
+              "blur": 12,
+              "why": "the manufacturer's name on the unit"
+            }
+          ],
+          "alt": "A grey heat pump unit against a white wall, with a paved path and small conifers on either side."
+        }
+      ]
+    },
+    {
+      "master": "pexels-12034871.jpg",
+      "source": "pexels",
+      "pexelsId": 12034871,
+      "page": "https://www.pexels.com/photo/white-steel-rib-radiator-in-a-new-bright-renovated-room-in-apartment-or-home-12034871/",
+      "photographer": "Patrycja Grobelny",
+      "photographerProfile": "https://www.pexels.com/@patrycja-grobelny-57039264/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/12034871/pexels-photo-12034871.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 3374,
+      "height": 2198,
+      "sha256": "a4a2721bcfe5e96380321dfb38b7579d0d1f8c2d317750300f02afa04f9a5a49",
+      "generated": false,
+      "uses": [
+        {
+          "id": "radiator-column",
+          "crop": null,
+          "retouch": [
+            {
+              "left": 1470,
+              "top": 500,
+              "width": 140,
+              "height": 300,
+              "blur": 5,
+              "why": "printed text on a small clip-on meter"
+            }
+          ],
+          "alt": "A white cast-iron column radiator on a pale wall, with a thermostatic valve on its pipe."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6585615.jpg",
+      "source": "pexels",
+      "pexelsId": 6585615,
+      "page": "https://www.pexels.com/photo/interior-of-minimalist-room-with-wooden-shelves-and-ac-6585615/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6585615/pexels-photo-6585615.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 7360,
+      "height": 4912,
+      "sha256": "5189c8be62a46e1171f200baf027fb0c86131c82aca823f26839999aaca231c4",
+      "generated": false,
+      "uses": [
+        {
+          "id": "room-air-conditioner",
+          "crop": {
+            "left": 1400,
+            "top": 0,
+            "width": 4800,
+            "height": 3200
+          },
+          "retouch": [
+            {
+              "left": 3380,
+              "top": 560,
+              "width": 600,
+              "height": 140,
+              "blur": 6,
+              "why": "a small maker’s mark on the indoor unit"
+            }
+          ],
+          "alt": "A white wall-mounted air-conditioning unit high on a pale grey wall above a low white cabinet, with pendant lights either side."
+        }
+      ]
+    },
+    {
+      "master": "pexels-11488801.jpg",
+      "source": "pexels",
+      "pexelsId": 11488801,
+      "page": "https://www.pexels.com/photo/hand-print-in-condensation-on-window-11488801/",
+      "photographer": "Darya Grey_Owl",
+      "photographerProfile": "https://www.pexels.com/@darya-grey_owl-132130036/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/11488801/pexels-photo-11488801.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 3072,
+      "height": 4608,
+      "sha256": "92ae3fe860cb27994bd7dc2c8efc89eef6890f761027d612e6e14649960795fd",
+      "generated": false,
+      "uses": [
+        {
+          "id": "condensation-window",
+          "crop": null,
+          "retouch": [],
+          "alt": "Condensation on a window pane, with a handprint and droplets running down the glass."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5463582.jpg",
+      "source": "pexels",
+      "pexelsId": 5463582,
+      "page": "https://www.pexels.com/photo/technician-fixing-an-aircon-5463582/",
+      "photographer": "José Andrés Pacheco Cortes",
+      "photographerProfile": "https://www.pexels.com/@jose-andres-pacheco-cortes-3641213/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5463582/pexels-photo-5463582.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 4000,
+      "height": 6000,
+      "sha256": "a12dbef7205860733ed4716b0418ea3f268449ab68e770e25416fbc834d7b84b",
+      "generated": false,
+      "uses": [
+        {
+          "id": "leak-check",
+          "crop": {
+            "left": 0,
+            "top": 2200,
+            "width": 4000,
+            "height": 3000
+          },
+          "retouch": [
+            {
+              "left": 780,
+              "top": 2980,
+              "width": 360,
+              "height": 220,
+              "blur": 8,
+              "why": "the maker’s name on the handheld detector"
+            }
+          ],
+          "alt": "A hand holds a handheld detector with a flexible probe against the coil of an outdoor air-conditioning unit."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7859953.jpg",
+      "source": "pexels",
+      "pexelsId": 7859953,
+      "page": "https://www.pexels.com/photo/plumber-repairing-power-source-7859953/",
+      "photographer": "Heiko Ruth",
+      "photographerProfile": "https://www.pexels.com/@heiko-ruth-53441229/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7859953/pexels-photo-7859953.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 5472,
+      "height": 3648,
+      "sha256": "215e85cb208779c13da673a97489f0f23338ee976743a90f9d75b56bb3767567",
+      "generated": false,
+      "uses": [
+        {
+          "id": "boiler-controls",
+          "crop": {
+            "left": 1400,
+            "top": 2060,
+            "width": 2600,
+            "height": 1588
+          },
+          "retouch": [
+            {
+              "left": 1400,
+              "top": 2060,
+              "width": 1650,
+              "height": 170,
+              "blur": 10,
+              "why": "the lower edge of a printed data plate"
+            }
+          ],
+          "alt": "A boiler’s control panel close up: two dials, a small red display and a pressure gauge."
+        }
+      ]
+    },
+    {
+      "master": "pexels-12644994.jpg",
+      "source": "pexels",
+      "pexelsId": 12644994,
+      "page": "https://www.pexels.com/photo/hand-of-a-person-turning-the-radiator-valve-12644994/",
+      "photographer": "BOOM 💥 Photography",
+      "photographerProfile": "https://www.pexels.com/@boom/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/12644994/pexels-photo-12644994.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 4288,
+      "height": 2848,
+      "sha256": "936da89f9078ce6073c4e165e3360d1c6074e4565c6be1f01f8f8b5fb4e5ec7d",
+      "generated": false,
+      "uses": [
+        {
+          "id": "radiator-valve",
+          "crop": null,
+          "retouch": [],
+          "alt": "A hand turns the head of a thermostatic radiator valve beside a white panel radiator."
+        }
+      ]
+    },
+    {
+      "master": "pexels-36818203.jpg",
+      "source": "pexels",
+      "pexelsId": 36818203,
+      "page": "https://www.pexels.com/photo/modern-smart-thermostat-with-user-interface-36818203/",
+      "photographer": "HUUM │sauna heaters",
+      "photographerProfile": "https://www.pexels.com/@huum-sauna-heaters-718199222/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/36818203/pexels-photo-36818203.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 7008,
+      "height": 4672,
+      "sha256": "0d9b164cf03af74837e621c55eeaaf7b7490c6e365e82bb28815281aad19c478",
+      "generated": false,
+      "uses": [
+        {
+          "id": "thermostat",
+          "crop": {
+            "left": 800,
+            "top": 600,
+            "width": 5200,
+            "height": 3467
+          },
+          "retouch": [],
+          "alt": "A finger presses the round dial of a black wall thermostat showing 25 on its display."
+        }
+      ]
+    },
+    {
+      "master": "pexels-3125905.jpg",
+      "source": "pexels",
+      "pexelsId": 3125905,
+      "page": "https://www.pexels.com/photo/electric-heater-in-a-room-3125905/",
+      "photographer": "Andrea Piacquadio",
+      "photographerProfile": "https://www.pexels.com/@olly/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/3125905/pexels-photo-3125905.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 3744,
+      "height": 5616,
+      "sha256": "4e9adb848f3f0a61c748b9cddc835ff8a6cde0f7ff6609e715e80e9fe5d5e775",
+      "generated": false,
+      "uses": [
+        {
+          "id": "room-radiator",
+          "crop": {
+            "left": 0,
+            "top": 600,
+            "width": 3744,
+            "height": 4680
+          },
+          "retouch": [],
+          "alt": "An empty room with wooden floorboards and a white column radiator under a tall arched window."
+        }
+      ]
+    },
+    {
+      "master": "pexels-13657362.jpg",
+      "source": "pexels",
+      "pexelsId": 13657362,
+      "page": "https://www.pexels.com/photo/facades-of-houses-in-suburb-13657362/",
+      "photographer": "Muhammed Zahid Bulut",
+      "photographerProfile": "https://www.pexels.com/@zahid/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/13657362/pexels-photo-13657362.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 5184,
+      "height": 3456,
+      "sha256": "2203e8319a432fdb9ab0bf5075f75bbf77eb2b2d4dabce40b3e8042f9d6f4f7f",
+      "generated": false,
+      "uses": [
+        {
+          "id": "terraced-street",
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 5184,
+            "height": 2916
+          },
+          "retouch": [],
+          "alt": "A row of red-brick terraced houses with gabled dormer windows under a cloudy blue sky."
+        }
+      ]
+    },
+    {
+      "master": "pexels-29226620.jpg",
+      "source": "pexels",
+      "pexelsId": 29226620,
+      "page": "https://www.pexels.com/photo/professional-plumber-installing-a-radiator-pipe-29226620/",
+      "photographer": "Sergei Starostin",
+      "photographerProfile": "https://www.pexels.com/@sejio402/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/29226620/pexels-photo-29226620.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 6000,
+      "height": 4000,
+      "sha256": "498cf839625e49e5a85009d11d2d1485b5bc9e1c7488558aada77c33964bade4",
+      "generated": false,
+      "uses": [
+        {
+          "id": "radiator-pipe",
+          "crop": null,
+          "retouch": [],
+          "alt": "Gloved hands fit a threaded steel pipe to the connection of a white radiator on a workbench, blue pipe wrenches beside it."
+        }
+      ]
+    },
+    {
+      "master": "pexels-18352564.jpg",
+      "source": "pexels",
+      "pexelsId": 18352564,
+      "page": "https://www.pexels.com/photo/ivy-on-house-wall-and-roof-tiles-18352564/",
+      "photographer": "zhou shen",
+      "photographerProfile": "https://www.pexels.com/@fatinmark/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/18352564/pexels-photo-18352564.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 5922,
+      "height": 3968,
+      "sha256": "2e3ad034fc515448ae95b37560407c95883832d5841ef45f0cb21c1fab634790",
+      "generated": false,
+      "uses": [
+        {
+          "id": "ivy-outdoor-units",
+          "crop": null,
+          "retouch": [
+            {
+              "left": 1960,
+              "top": 1530,
+              "width": 460,
+              "height": 130,
+              "blur": 14,
+              "why": "a brand name on the left unit"
+            },
+            {
+              "left": 2020,
+              "top": 2170,
+              "width": 430,
+              "height": 460,
+              "blur": 16,
+              "why": "a brand logo on the left unit"
+            },
+            {
+              "left": 5440,
+              "top": 1520,
+              "width": 420,
+              "height": 130,
+              "blur": 14,
+              "why": "a brand name on the right unit"
+            },
+            {
+              "left": 5480,
+              "top": 2140,
+              "width": 400,
+              "height": 430,
+              "blur": 16,
+              "why": "a brand logo on the right unit"
+            }
+          ],
+          "alt": "Two white outdoor air-conditioning units on a wall overgrown with ivy, under red roof tiles."
+        }
+      ]
+    }
+  ]
+}
