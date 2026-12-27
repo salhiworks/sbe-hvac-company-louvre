@@ -2424,3 +2424,27 @@ main:has(> .closing:last-child) + .footer {
 .about-register .register-photo img {
   object-position: 72% 50%;
 }
+
+/* A long business name wraps between its words on phones, and the buttons keep their place. A name that fits on one line looks the same as before. */
+@media (max-width: 63.99em) {
+  .masthead:has(.is-long) .brand {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+
+  .masthead:has(.is-long) .wordmark,
+  .masthead:has(.is-long) .wordmark-name {
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .masthead:has(.is-long) .nav-narrow {
+    flex: none;
+  }
+}
+
+.footer-brand .wordmark:has(.is-long) {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}

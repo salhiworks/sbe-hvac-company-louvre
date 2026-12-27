@@ -10,7 +10,7 @@ export const telHref = (phone: string) => `tel:${phone.replace(/[^+\d]/g, '')}`;
 export function Wordmark({ name }: { name: string }) {
   return (
     <span className="wordmark">
-      <span className="wordmark-name">{name}</span>
+      <span className={`wordmark-name${name.length > 23 ? ' is-long' : ''}`}>{name}</span>
       <span className="wordmark-degree" aria-hidden="true" />
     </span>
   );
